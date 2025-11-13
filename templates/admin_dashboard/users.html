@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<h3>Users</h3>
+<table class="table table-dark">
+  <thead><tr><th>Username</th><th>Email</th><th>Date joined</th></tr></thead>
+  <tbody>
+    {% for u in users %}
+      <tr><td>{{ u.username }}</td><td>{{ u.email }}</td><td>{{ u.date_joined }}</td></tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% endblock %}

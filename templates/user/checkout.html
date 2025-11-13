@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+<h3>Checkout</h3>
+<p>Total: ₹{{ total }}</p>
+<form method="post">
+  {% csrf_token %}
+  {{ form.as_p }}
+  <div class="mb-3">
+    <label class="form-label">Payment method</label>
+    <select class="form-select" name="payment">
+      <option>Cash on Delivery</option>
+      <option>Dummy Gateway</option>
+    </select>
+  </div>
+  <button class="btn btn-success">Place Order</button>
+</form>
+{% endblock %}

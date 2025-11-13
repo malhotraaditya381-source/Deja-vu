@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<h3>Products</h3>
+<a class="btn btn-success mb-3" href="{% url 'create_product' %}">Create Product</a>
+<table class="table table-dark">
+  <thead><tr><th>Title</th><th>Category</th><th>Price</th><th>Stock</th></tr></thead>
+  <tbody>
+    {% for p in products %}
+      <tr><td>{{ p.title }}</td><td>{{ p.category.name }}</td><td>₹{{ p.price }}</td><td>{{ p.stock }}</td></tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% endblock %}
