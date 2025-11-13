@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="text-center mt-5">
+  <h1 class="display-5">Welcome to Deja-vu Shop</h1>
+  <p class="lead">A Souled Store–style demo built with Django</p>
+  <div class="d-flex justify-content-center gap-3 mt-4">
+    <a class="btn btn-primary btn-lg" href="{% url 'home' %}">Go to User Site</a>
+    <a class="btn btn-outline-light btn-lg" href="{% url 'dashboard' %}">Go to Admin Dashboard</a>
+  </div>
+</div>
+{% endblock %}
